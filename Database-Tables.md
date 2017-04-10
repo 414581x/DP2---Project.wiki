@@ -3,3 +3,4 @@
 | ------- | ---- | ----- | ---- | --- | ----- | ----- |
 # Staff Details
 | Staff_ID | First_Name | Last_Name | Position | Password |
+| -------- | ---------- | --------- | -------- | -------- |
