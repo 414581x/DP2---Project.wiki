@@ -1,24 +1,24 @@
 # Items Sold Table
+Primary key and Foreign Key is Item_ID
 | Item_ID | No_Sold |
 | ------- | ------- |
-Primary key and Foreign Key is Item_ID
 # Items Table
+Primary key and Foreign Key is Item_ID
 | Item_ID | Type | Brand | Name |
 | ------- | ---- | ----- | ---- |
-Primary key and Foreign Key is Item_ID
 # Items Price
+Primary key and Foreign Key is Item_ID
 | Item_ID | Price |
 | ------- | ----- |
-Primary key and Foreign Key is Item_ID
 # Items Available
+Primary key and Foreign Key is Item_ID
 | Item_ID | Qty |
 | ------- | --- |
-Primary key and Foreign Key is Item_ID
 # Staff Details
+Primary key and Foreign Key is Staff_ID
 | Staff_ID | First_Name | Last_Name | Position |
 | -------- | ---------- | --------- | -------- |
-Primary key and Foreign Key is Staff_ID
 # Staff Login
+Primary key and Foreign Key is Staff_ID
 | Staff_ID | Password |
 | -------- | -------- |
-Primary key and Foreign Key is Staff_ID
