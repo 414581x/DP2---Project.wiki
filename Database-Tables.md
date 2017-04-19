@@ -1,10 +1,10 @@
 # Items Sold Table
-| Item_ID | No_Sold | Date |
-| ------- | ------- | ---- |
+| Item_ID | No_Sold | Date_Sold |
+| ------- | ------- | --------- |
 
 
 
-Primary key is the combination of Item_ID and Date. Foreign Key is the Item_ID. Item_ID is a string and No_Sold is an integer.
+Primary key is the combination of Item_ID and Date_sold. Foreign Key is the Item_ID. Item_ID is a string and No_Sold is an integer. Date_Sold is a date type. 
 # Items Table
 | Item_ID | Type | Brand | Name |
 | ------- | ---- | ----- | ---- |
