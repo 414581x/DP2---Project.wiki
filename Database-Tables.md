@@ -22,7 +22,7 @@ Primary key and Foreign Key is Item_ID. Item_ID is a string and Price is a doubl
 | ------- | --- |
 
 
-Primary key and Foreign Key is Item_ID. Item_ID is a string and No_Sold is an integer.
+Primary key and Foreign Key is Item_ID. Item_ID is a string and Qty is an integer.
 # Staff Details
 | Staff_ID | First_Name | Last_Name | Position |
 | -------- | ---------- | --------- | -------- |
