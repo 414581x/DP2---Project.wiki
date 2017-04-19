@@ -19,6 +19,8 @@ Primary key and Foreign Key is Staff_ID
 | Staff_ID | First_Name | Last_Name | Position |
 | -------- | ---------- | --------- | -------- |
 # Staff Login
-Primary key and Foreign Key is Staff_ID
 | Staff_ID | Password |
 | -------- | -------- |
+
+
+Primary key and Foreign Key is Staff_ID
