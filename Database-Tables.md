@@ -24,11 +24,11 @@ Primary key and Foreign Key is Item_ID. Item_ID is a string and Price is a doubl
 
 Primary key and Foreign Key is Item_ID. Item_ID is a string and Qty is an integer.
 # Staff Details
-| Staff_ID | First_Name | Last_Name | Position |
-| -------- | ---------- | --------- | -------- |
+| Staff_ID | First_Name | Last_Name | Position | Gender |
+| -------- | ---------- | --------- | -------- | ------ |
 
 
-Primary key and Foreign Key is Staff_ID. Staff_ID, First_Name, Last_Name and Position are strings.
+Primary key and Foreign Key is Staff_ID. Staff_ID, First_Name, Last_Name and Position are strings. Gender is a character.
 # Staff Login
 | Staff_ID | Password |
 | -------- | -------- |
