@@ -6,11 +6,11 @@
 
 Primary key is the combination of Item_ID and Date_sold. Foreign Key is the Item_ID. Item_ID is a string and No_Sold is an integer. Date_Sold is a date type. 
 # Items Table
-| Item_ID | Type | Brand | Name | Price | Qty |
-| ------- | ---- | ----- | ---- | ----- | --- |
+| Item_ID | Category_ID | Brand | Item_Name | Price | Qty |
+| ------- | ----------- | ----- | --------- | ----- | --- |
 
 
-Primary key and Foreign Key is Item_ID. Item_ID, Type, Brand and Name are strings. Price is a double. Qty is an integer.
+Primary key and Foreign Key is Item_ID. Brand and Item_Name are strings. Price is a double. Item_ID, Qty and Category_ID is an integer.
 
 # Staff Details
 | Staff_ID | First_Name | Last_Name | Position | Password |
