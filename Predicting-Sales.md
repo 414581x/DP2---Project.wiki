@@ -12,6 +12,9 @@ It involves using a window to average a series of inputs to find the future valu
 
 # References
 http://php.net/manual/en/function.trader-tsf.php
+
 http://www.ezforecaster.com/TimeSeriesForecasting.htm
+
 https://www.tradingtechnologies.com/help/x-study/technical-indicator-definitions/time-series-forecast-tsf/
+
 http://www.real-statistics.com/time-series-analysis/basic-time-series-forecasting/simple-moving-average/
